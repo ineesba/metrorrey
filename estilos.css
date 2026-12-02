@@ -1,0 +1,433 @@
+/*estilos generales*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #1e293b;
+    font-size: 36px;
+    text-align: center;
+}
+
+h2 {
+    color: #1e293b;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+p {
+    color: #64748b;
+    font-size: 16px;
+    text-align: center;
+}
+
+/*contenedor de controles*/
+.controles {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+/*distribución de controles*/
+.fila-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+/*opciones adicionales*/
+.opciones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/*campos de selección*/
+.campo {
+    margin-bottom: 0;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/*listas desplegables*/
+select {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    width: 250px;
+    cursor: pointer;
+    height: 46px;
+}
+
+/*botón de cálculo*/
+#calcular {
+    background-color: #1e293b;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 46px;
+}
+
+#calcular:hover {
+    background-color: #334155;
+}
+
+/*contenedor del resultado*/
+#resultado {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/*botón de intercambio*/
+#intercambiar {
+    background-color: #1e293b;
+    color: white;
+    font-size: 24px;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#intercambiar:hover {
+    background-color: #334155;
+}
+
+/*botón de limpieza*/
+#limpiar {
+    background-color: white;
+    color: #1e293b;
+    height: 46px;
+    padding: 0 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#limpiar:hover {
+    background-color: #e2e8f0;
+}
+
+/*checkbox de ascensores*/
+#accesible {
+    width: 18px;
+    height: 18px;
+    accent-color: #1e293b;
+    cursor: pointer;
+}
+
+/*contenedor del mapa*/
+.contenedor-mapa {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#mapaMetro {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/*leyenda del mapa*/
+.leyenda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px;
+}
+
+.leyenda>span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/*colores de las líneas*/
+.color-linea {
+    width: 30px;
+    height: 6px;
+    border-radius: 4px;
+}
+
+.linea1 {
+    background-color: #ffad29;
+}
+
+.linea2 {
+    background-color: #65b558;
+}
+
+.linea3 {
+    background-color: #f04b19;
+}
+
+/*símbolo de transbordo*/
+.simbolo-transbordo {
+    width: 15px;
+    height: 15px;
+    border: 3px solid black;
+    border-radius: 50%;
+    background-color: white;
+}
+
+/*estaciones interactivas*/
+.estacion {
+    cursor: pointer;
+    transition: fill 0.2s;
+}
+
+.estacion:hover {
+    fill: #cbd5e1;
+}
+
+/*filtros de líneas*/
+.leyenda>label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.leyenda input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #1e293b;
+}
+
+/*resaltado del trayecto*/
+.atenuado {
+    opacity: 0.15;
+}
+
+.conexion-ruta {
+    stroke-width: 9;
+}
+
+.estacion-ruta {
+    stroke-width: 4;
+}
+
+/*símbolos de origen y destino*/
+.simbolo-origen {
+    width: 15px;
+    height: 15px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: #2563eb;
+}
+
+.simbolo-destino {
+    width: 15px;
+    height: 15px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: #dc2626;
+}
+
+/*listado del recorrido*/
+.lista-recorrido {
+    max-width: 400px;
+    margin: 25px auto;
+    text-align: left;
+    padding-left: 35px;
+}
+
+.estacion-recorrido {
+    position: relative;
+    padding: 12px 25px;
+    border-left: 6px solid;
+    margin-left: 10px;
+}
+
+/*círculos de las estaciones del recorrido*/
+.estacion-recorrido::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    left: -11px;
+    top: 21px;
+    transform: translateY(-50%);
+}
+
+/*colores de las líneas del recorrido*/
+.recorrido-linea1 {
+    --color-linea: #ffad29;
+    border-color: var(--color-linea);
+}
+
+.recorrido-linea2 {
+    --color-linea: #65b558;
+    border-color: var(--color-linea);
+}
+
+.recorrido-linea3 {
+    --color-linea: #f04b19;
+    border-color: var(--color-linea);
+}
+
+/*círculos de origen y destino*/
+.origen-recorrido::before {
+    background-color: #2563eb;
+}
+
+.destino-recorrido::before {
+    background-color: #dc2626;
+}
+
+/*representación del cambio de línea*/
+.transbordo-recorrido {
+    font-weight: bold;
+    border-image: linear-gradient(to bottom,
+            var(--color-entrada) 21px,
+            var(--color-salida) 21px)1;
+}
+
+.transbordo-recorrido::before {
+    width: 16px;
+    height: 16px;
+    left: -13px;
+    border-width: 3px;
+}
+
+/*distribución del resultado*/
+.resultado-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.resumen-trayecto {
+    padding: 20px;
+}
+
+.detalle-trayecto {
+    border-left: 1px solid #e2e8f0;
+    padding-left: 30px;
+    max-height: 350px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.detalle-trayecto h3 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+/*ajuste del resultado en ventanas estrechas*/
+@media (max-width: 700px) {
+    .resultado-columnas {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-trayecto {
+        border-left: none;
+        padding-left: 0;
+    }
+}
+
+/*aviso de transbordo*/
+.aviso-transbordo {
+    font-size: 13px;
+    color: #475569;
+    background-color: #f1f5f9;
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+}
+
+/*indicadores de línea*/
+.insignia-linea {
+    padding: 4px 10px;
+    border-radius: 5px;
+    color: #172033;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/*ascensores del mapa*/
+.simbolo-ascensor-mapa {
+    font-size: 18px;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.mostrar-ascensores .simbolo-ascensor-mapa {
+    visibility: visible;
+}
+
+/*ascensor de la leyenda*/
+.simbolo-ascensor-leyenda {
+    font-size: 20px;
+}
+
+/*ascensores del recorrido*/
+.ascensor-recorrido {
+    position: absolute;
+    left: -40px;
+    top: 21px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    visibility: hidden;
+}
+
+.mostrar-ascensores .ascensor-recorrido {
+    visibility: visible;
+}
+
+/*inicio y fin de la línea del recorrido*/
+.origen-recorrido {
+    border-image: linear-gradient(to bottom,
+            transparent 21px,
+            var(--color-linea) 21px) 1;
+}
+
+.destino-recorrido {
+    border-image: linear-gradient(to bottom,
+            var(--color-linea) 21px,
+            transparent 21px) 1;
+}

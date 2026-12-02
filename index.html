@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metrorrey - Trayecto óptimo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!--cabecera de la aplicación-->
+    <h1>Metrorrey</h1>
+    <p>Planificador de rutas del metro de Monterrey</p>
+
+    <!--controles de selección y cálculo-->
+    <div class="controles">
+        <div class="fila-principal">
+            <!--selección de origen-->
+            <div class="campo">
+                <label for="origen">Estación de origen:</label>
+                <select id="origen">
+                    <option value="">Selecciona una estación</option>
+                </select>
+            </div>
+
+            <!--intercambio de estaciones-->
+            <button id="intercambiar">⇄</button>
+
+            <!--selección de destino-->
+            <div class="campo">
+                <label for="destino">Estación de destino:</label>
+                <select id="destino">
+                    <option value="">Selecciona una estación</option>
+                </select>
+            </div>
+
+            <button id="calcular">Calcular ruta</button>
+            <button id="limpiar">Limpiar</button>
+        </div>
+
+        <!--visualización de ascensores-->
+        <div class="opciones">
+            <input type="checkbox" id="accesible">
+            <label for="accesible">Mostrar estaciones con ascensor</label>
+        </div>
+
+    </div>
+
+    <!--resultado del trayecto-->
+    <div id="resultado">
+        <h2>Resultado del trayecto</h2>
+        <p>Todavía no se ha calculado ninguna ruta</p>
+    </div>
+
+
+
+    <!--mapa interactivo-->
+    <div class="contenedor-mapa">
+        <!--leyenda y filtros de líneas-->
+        <div class="leyenda">
+            <label>
+                <input type="checkbox" id="mostrarL1" checked>
+                <span class="color-linea linea1"></span>
+                Línea 1
+            </label>
+            <label>
+                <input type="checkbox" id="mostrarL2" checked>
+                <span class="color-linea linea2"></span>
+                Línea 2
+            </label>
+            <label>
+                <input type="checkbox" id="mostrarL3" checked>
+                <span class="color-linea linea3"></span>
+                Línea 3
+            </label>
+            <span><span class="simbolo-transbordo"></span>Transbordo</span>
+            <span>
+                <span class="simbolo-origen"></span>
+                Origen
+            </span>
+
+            <span>
+                <span class="simbolo-destino"></span>
+                Destino
+            </span>
+
+            <span>
+                <span class="simbolo-ascensor-leyenda">🛗</span>
+                Ascensor
+            </span>
+        </div>
+
+        <!--representación svg del mapa-->
+        <svg id="mapaMetro" viewBox="0 0 1600 1150">
+
+
+        </svg>
+    </div>
+    <!--carga de javascript-->
+    <script src="script.js"></script>
+</body>
+
+</html>
