@@ -1,0 +1,20 @@
+INSTRUCCIONES PARA LA EJECUCIÓN DE LA INTERFAZ
+
+1. Se debe tener instalado tanto Java Development como Visual Studio Code
+2. Se debe tener instalada la extensión de VS Code "Live Server"
+3. Se debe tener descargado los códigos fuente (Estación.java, Conexion.java, TipoConexion.java, Grafo.java y AEstrella.java) encontrados en este repositorio
+4. Abrir la carpeta donde está ubicado todo el proyecto donde deberán estar también estilos.css, index.html, script.js y Servidor.java en VS Code (todos estos también están en el repositorio)
+5. Abrir una nueva terminal en VS Code (Terminal -> New Terminal). No se debe cerrar la terminal hasta que se indique.
+6. Situarse con el comando cd en la carpeta donde esté ubicado el proyecto
+7. Compilar todos los archivos .java del proyecto mediante javac -encoding UTF-8 *.java
+8. Ejecutar el programa Servidor.java mediante java "-Dstdout.encoding=UTF-8" Servidor. Debe aparecer un mensaje que indica que el servidor se ha iniciado en http://localhost:8080
+9. Abrir el archivo index.html con Live Server 
+10. Se abrirá automáticamente la aplicación en el navegador. 
+11. Elegir una estación origen 
+12. Elegir una estación destino
+13. Si se quiere priorizar aquellas rutas accesibles para personas con movilidad reducida se debe marcar la casilla de "Mostrar estaciones con ascensor".
+14. Darle al botón "Calcular Ruta". Aparecerá el nombre del origen, del destino, el tiempo estimado, el número de transbordos y el número de estaciones que hay entre el origen y destino (y si estas tienen ascensor). Además, se mostrará una imagen del recorrido con los colores de las líneas y el nombre de las estaciones. Abajo, se puede observar la leyenda de lo que significa cada símbolo en la imagen. 
+15. Si se quiere buscar otra ruta, pulsar el botón "Limpiar" y volver al paso 11. 
+16. Para finalizar la ejecución, se debe cerrar la página web, detener Live Server y pulsar Ctrl + C en la terminal del servidor Java.   
+
+
